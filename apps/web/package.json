@@ -1,0 +1,17 @@
+{
+  "name": "@metro/web",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@metro/simulation": "*",
+    "@metro/renderer": "*",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "lucide-react": "1.95.0",
+    "zustand": "5.1.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0"
+  }
+}
